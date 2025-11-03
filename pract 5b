@@ -1,0 +1,15 @@
+
+mu <- 799
+x_bar <- 760
+n <- 40
+sigma <- 60
+alpha<-0.05
+z_stat <- (x_bar - mu) / (sigma / sqrt(n))
+p_value_z <- 2 * (pnorm(z_stat))
+cat("Z statistic =", z_stat, "\n")
+cat("P-value =", p_value_z, "\n")
+if (p_value_z < alpha ) {
+} else {
+cat("Result: Accept the null hypothesis. The claim is
+supported.\n\n")
+}
